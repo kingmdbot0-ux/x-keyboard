@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">X-KEYBOARD</string>
+    <string name="ime_name">X-KEYBOARD</string>
+    <string name="subtype_en_us">English (US)</string>
+    <string name="subtype_ur">Urdu (اردو)</string>
+    <string name="subtype_ar">Arabic (العربية)</string>
+</resources>

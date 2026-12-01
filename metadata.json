@@ -1,0 +1,6 @@
+{
+  "name": "X-KEYBOARD",
+  "description": "X-KEYBOARD — TYPE WITHOUT LIMITS. Developed by MR X. Complete translucent glass keyboard with 220+ static themes, 100+ live animated canvas wallpapers, custom photo & video backgrounds, debounced typing, 63+ stylish fonts, exclusive Unicode & Kaomoji.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
